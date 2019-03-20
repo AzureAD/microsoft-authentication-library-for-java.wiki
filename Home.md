@@ -5,6 +5,5 @@ Date | Release | Blog post| Main features
 ------| ------- | ---------| ---------
 *(Not Started)* | *MSAL vFuture* |  | TBA
 *(Not Started)* | *MSAL vNearFuture* |  | ADFS 2019 
-*(In progress)* | *MSAL 0.0.x |  | Aligning API to MSAL API, Builders, E2E Tests, Telemetry, Cache, Authority Aliases, 
-B2C support
+*(In progress)* | *MSAL 0.0.x |  | Aligning API to MSAL API, Builders, E2E Tests, Telemetry, Cache, Authority Aliases, B2C support
 *January 2019* | 0.0.1 |  | ADAL parity
