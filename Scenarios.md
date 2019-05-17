@@ -5,7 +5,7 @@ MSAL4J can be used to acquire tokens for a protected API. Tokens can be acquired
 - Public client applications (Desktop / Mobile) use the [PublicClientApplication](Client-Applications#public-client-and-confidential-client-applications) class
 - Confidential client applications (Web apps, Web APIs, and daemon applications - desktop or Web). These type of apps use the [ConfidentialClientApplication](Client-Applications#public-client-and-confidential-client-applications)
 
-MSAL4J supports acquiring tokens either in the name of a **user** ![image](https://user-images.githubusercontent.com/13203188/44856646-c93ec600-ac22-11e8-85d0-12eaa505b123.png), or, (and only for confidential client applications), in the name of the application itself (for no user). In that case the confidential client application shares a secret with Azure AD ![image](https://user-images.githubusercontent.com/13203188/44856653-cd6ae380-ac22-11e8-95d7-52527361ff89.png)
+MSAL4J supports acquiring tokens either in the name of a user, or, (and only for confidential client applications), in the name of the application itself (for no user). In that case the confidential client application shares a secret with Azure AD
 
 MSAL4J can be used in applications running on different operations systems (Windows, Linux, Mac). Scenarios might differ depending on platform. 
 
