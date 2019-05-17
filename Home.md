@@ -1,12 +1,20 @@
 MSAL4J (Microsoft Authentication Library for Java) is an authentication library which enables you to acquire tokens from Azure AD, to access protected Web APIs (Microsoft APIs or applications registered with Azure Active Directory).
 
-## Getting started with MSAL4J
-1. What are the authentication [scenarios](scenarios), [why use MSAL.NET](MSAL.NET-supports-multiple-application-architectures-and-multiple-platforms)? for which application architectures?, and which platforms / target OS?
-1. Pre-requisite: you need to [Register your app](Register-your-application-with-Azure-Active-Directory) with Azure Active Directory
-1. Type of [Client Applications](Client-Applications): public client applications and confidential client applications
-1. [Acquiring Tokens](Acquiring-Tokens) to access a protected API
+## Overview
 
-Welcome to the microsoft-authentication-library-for-java wiki!
+1. Learn about the basic usage and concepts in [ADAL4J Basics](#Getting started with MSAL4J).
+
+2. **Pre-requisite**: Before using MSAL4J you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
+
+3. Instantiate and configure the [Client Application](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationContext).
+
+4. Learn more about the ways to [acquire a token](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/Acquire-tokens) using MSAL4J. This returns an [AuthenticationResult](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationResult).
+
+5. Follow [best practices for a robust enterprise ready application](https://github.com/AzureAD/microsoft-authentication-library-for-java/issues).
+
+6. Refer [FAQ](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/FAQs) for common issues and known bugs.
+
+
 
 ## Roadmap
 Date | Release | Blog post| Main features
