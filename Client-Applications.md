@@ -15,9 +15,7 @@ Contrary to ADAL (which proposes the notion of AuthenticationContext, which is a
   ![image](https://user-images.githubusercontent.com/13203188/53402429-05749880-39b2-11e9-809e-d29f38a77bff.png)  ![image](https://user-images.githubusercontent.com/13203188/53402444-0a394c80-39b2-11e9-9b0c-2a71eb2ac819.png)
   ![image](https://user-images.githubusercontent.com/13203188/53403025-1f62ab00-39b3-11e9-9597-af6fd420a61f.png)
 
-MSAL.NET defines ``IPublicClientApplication`` interfaces for public client applications and ``IConfidentialClientApplication`` for confidential client applications, as well as a base interface ``IClientApplicationBase`` for the contract common to both types of applications.
-
-![image](https://user-images.githubusercontent.com/13203188/55966452-bab89280-5c78-11e9-95a6-d769a912d149.png)
+MSAL4J defines ``IPublicClientApplication`` interfaces for public client applications and ``IConfidentialClientApplication`` for confidential client applications, as well as a base interface ``IClientApplicationBase`` for the contract common to both types of applications.
 
 View of the application interfaces.
 
