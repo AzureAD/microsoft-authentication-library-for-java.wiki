@@ -18,6 +18,6 @@ MSAL4J (Microsoft Authentication Library for Java) is an authentication library 
 Date | Release | Blog post| Main features
 ------| ------- | ---------| ---------
 *(Not Started)* | *MSAL vFuture* |  | TBA
-*(Not Started)* | *MSAL vNearFuture* |  | ADFS 2019, B2C support, FOCI support
-*(In progress)* | *MSAL 0.0.x |  | Aligning API to MSAL API, Builders, E2E Tests, Telemetry, Cache, Authority Aliases
-*January 2019* | 0.0.1 |  | ADAL parity
+*(Not Started)* | *MSAL vNearFuture* |  | ADFS 2019, FOCI support
+*(In progress)* | 0.0.2-preview |  | Support for B2C accounts 
+*January 2019* | 0.0.1-preview |  | ADAL parity, builder pattern, telemetry, cache, authority aliases
