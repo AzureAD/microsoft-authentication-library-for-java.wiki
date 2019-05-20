@@ -2,7 +2,7 @@ MSAL4J (Microsoft Authentication Library for Java) is an authentication library 
 <br/><br/>
 ## Overview
 
-1. Learn about the basic usage and concepts in [ADAL4J Basics](#Getting started with MSAL4J).
+1. [Why use MSAL4J?](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Why-use-MSAL4J-%3F).
 
 2. **Pre-requisite**: Before using MSAL4J you will have to [register your applications with Azure AD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications).
 
