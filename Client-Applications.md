@@ -34,5 +34,5 @@ Before instantiating your app, you'll need to [register](Register-your-applicati
 - Its `clientID` (a string representing a GUID)
 - The identity provider  URL (named the instance) and the sign-in audience for your application. These two parameters are collectively known as the authority.
 - Possibly the `TenantID` in the case you are writing a line of business application (just for your organization, also named single-tenant application)
-- In case it's a confidential client app, its application secret (`clientSecret` string) or certificate (of type `X509Certificate2`)
-- For web apps, and sometimes for public client apps (in particular when your app needs to use a broker), you'll have also set the `redirectUri` where the identity provider will contact back your application with the security tokens.
+- In case it's a confidential client app, its application secret (`clientSecret` string) or certificate 
+- For web apps, you'll have also set the `redirectUri` where the identity provider will contact back your application with the security tokens.
