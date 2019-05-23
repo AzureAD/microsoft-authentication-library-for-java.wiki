@@ -9,8 +9,7 @@ During the registration of a the confidential client application with Azure AD, 
 
 - Create `IClientCredential` using the `ClientCredentialFactory`, passing in the client secret, which should be a string.
 
-` String CLIENT_SECRET;  
-
+` String CLIENT_SECRET; <br/>
 IClientCredential credential = ClientCredentialFactory.create(CLIENT_SECRET)`
 
 
