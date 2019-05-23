@@ -22,24 +22,28 @@ In this case, when the application is registered with Azure AD, it uploads the p
 - Create `IClientCredential` using the `ClientCredentialFactory`, passing in either both the public and private keys, or a InputStream of the pkcs12
 
 
-`
+```
 PrivateKey privateKey;  
 X509Certificate publicKey;  
-IClientCredential credential = ClientCredentialFactory.create(privateKey, publicKey)` 
+IClientCredential credential = ClientCredentialFactory.create(privateKey, publicKey)
+```
 
 or 
 
-`
+```
 InputStream inputStream;  
 String password;  
-IClientCredential credential = ClientCredentialFactory.create(inputStream, password)`
+IClientCredential credential = ClientCredentialFactory.create(inputStream, password)
+```
 
 
-- You would then create a confiential client application and pass in the client credential. 
+- You would then create a confidential client application and pass in the client credential. 
 
-`ConfidentialClientApplication app =
+```
+ConfidentialClientApplication app =
                     ConfidentialClientApplication.builder(
                         CLIENT_ID,
                         credential)
-                .build();`
+                .build();
+```
 
