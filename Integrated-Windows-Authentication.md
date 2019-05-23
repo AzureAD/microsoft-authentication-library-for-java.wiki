@@ -15,6 +15,6 @@ If your desktop or mobile application runs on Windows, and on a machine connecte
   - or the tenant admin must have previously consented to all users in the tenant to use the application.
   - This means that:
      - either you as a developer have pressed the **Grant** button on the Azure portal for yourself, 
-     - or a tenant admin has pressed the **Grant/revoke admin consent for {tenant domain}** button in the **API permissions** tab of the registration for the application (See [Add permissions to access web APIs]
+     - or a tenant admin has pressed the **Grant/revoke admin consent for {tenant domain}** button in the **API permissions** tab of the registration for the application 
      - or you have provided a way for users to consent to the application 
      - or you have provided a way for the tenant admin to consent for the application 
