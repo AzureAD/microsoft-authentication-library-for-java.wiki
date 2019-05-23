@@ -3,8 +3,8 @@
 - [Why use MSAL4J](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Why-use-MSAL4J-%3F)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
 - [Scenarios](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Scenarios)
-- [Client Applications](https://github.com/AzureAD/azure-activedirectory-library-for-java/wiki/AuthenticationContext)
-- [Acquiring tokens]()
+- [Client Applications](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Applications)
+- [Acquiring tokens](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Tokens)
 - [IAuthenticationResult](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/IAuthenticationResult)
 - [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)
 
