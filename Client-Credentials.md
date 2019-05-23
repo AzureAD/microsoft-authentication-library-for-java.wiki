@@ -9,7 +9,7 @@ During the registration of a the confidential client application with Azure AD, 
 
 - Create `IClientCredential` using the `ClientCredentialFactory`, passing in the client secret, which should be a string.
 
-` String CLIENT_SECRET; 
+` String CLIENT_SECRET;  
 IClientCredential credential = ClientCredentialFactory.create(CLIENT_SECRET)`
 
 
@@ -21,15 +21,15 @@ In this case, when the application is registered with Azure AD, it uploads the p
 
 
 `
-PrivateKey privateKey;
-X509Certificate publicKey;
+PrivateKey privateKey;  
+X509Certificate publicKey;  
 IClientCredential credential = ClientCredentialFactory.create(privateKey, publicKey)` 
 
 or 
 
 `
-InputStream inputStream;
-String password; 
+InputStream inputStream;  
+String password;  
 IClientCredential credential = ClientCredentialFactory.create(inputStream, password)`
 
 
