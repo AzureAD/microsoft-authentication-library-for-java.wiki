@@ -6,8 +6,8 @@
 - [Client Applications](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Applications)
 - [Acquiring tokens](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Tokens)
 - [IAuthenticationResult](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/IAuthenticationResult)
-- [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API) 
--[B2C](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/AAD-B2C-specifics)
+- [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)
+- [B2C](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/AAD-B2C-specifics)
 
 ### Configure, build, and test
 - [Build with Maven](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Maven)
