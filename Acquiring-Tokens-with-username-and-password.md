@@ -18,7 +18,6 @@ ADAL4J supports in the user name and password flow for public client application
                 authority(AUTHORITY).
                 build();
 
-
        UserNamePasswordParameters paramaters = 
                         UserNamePasswordParameters.builder(
                             scopes,
