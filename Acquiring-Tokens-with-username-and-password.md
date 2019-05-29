@@ -7,6 +7,28 @@ ADAL4J supports in the user name and password flow for public client application
 > - users who need to do MFA won't be able to sign-in (as there is no interaction)
 > - Users won't be able to do single sign-on
 
+```
+      final String AUTHORITY;
+      final String APP_ID;
+      String userName;
+      String password;
+      List<String> scopes;
+
+       PublicClientApplication pca = new PublicClientApplication.Builder(APP_ID).
+                authority(AUTHORITY).
+                build();
+
+
+       UserNamePasswordParameters paramaters = 
+                        UserNamePasswordParameters.builder(
+                            scopes,
+                            userName,
+                            password.toCharArray()).build()
+
+        IAuthenticationResult result = pca.acquireToken(parameters).get();
+
+```
+
 For more information about why you want to avoid using this grant, you can, for instance read the following article which explains [why Microsoft is working to make passwords a thing of the past](https://news.microsoft.com/features/whats-solution-growing-problem-passwords-says-microsoft/).
 
 To view a sample of authenticating via the username-password flow, take a look at [Java console application sample]().
