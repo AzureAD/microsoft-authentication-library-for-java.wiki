@@ -15,6 +15,7 @@
 
 ### Advanced topics
 - [Logging](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Logging)
+- [Telemetry](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Telemetry)
 
 ### FAQ & Common Issues
 - [FAQS](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/FAQs)
