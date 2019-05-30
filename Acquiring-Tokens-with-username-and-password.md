@@ -22,7 +22,7 @@ ADAL4J supports in the user name and password flow for public client application
                         UserNamePasswordParameters.builder(
                             scopes,
                             userName,
-                            password.toCharArray()).build()
+                            password.toCharArray()).build();
 
         IAuthenticationResult result = pca.acquireToken(parameters).get();
 
