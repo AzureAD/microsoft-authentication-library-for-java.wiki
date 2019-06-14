@@ -30,7 +30,7 @@ View of the application interfaces.
 
 ### Pre-requisites
 
-Before instantiating your app, you'll need to [register](Register-your-application-with-Azure-Active-Directory) it. You will therefore know:
+Before instantiating your app, you'll need to [register](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app) it. You will therefore know:
 - Its `clientID` (a string representing a GUID)
 - The identity provider  URL (named the instance) and the sign-in audience for your application. These two parameters are collectively known as the authority.
 - Possibly the `TenantID` in the case you are writing a line of business application (just for your organization, also named single-tenant application)
