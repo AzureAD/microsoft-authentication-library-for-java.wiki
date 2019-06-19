@@ -1,4 +1,4 @@
-### Getting started with ADAL Java
+### Getting started with MSAL Java
 - [Home](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki)
 - [Why use MSAL4J](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Why-use-MSAL4J-%3F)
 - [Register your app with AAD](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-integrating-applications)
