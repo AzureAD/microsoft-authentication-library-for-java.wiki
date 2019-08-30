@@ -62,11 +62,15 @@ Below is a naive implementation of custom serialization of token cache serializa
 
 
 ```Java
+
+// Loads cache from file
 String dataToInitCache = readResource(this.getClass(), "/cache_data/serialized_cache.json");
 
 ITokenCacheAccessAspect persistenceAspect = new TokenPersistence(dataToInitCache);
 
-PublicClientApplication app = PublicClientApplication.builder("my_client_id").setTokenCacheAccessAspect(persistenceAspect).build(); // By setting *TokenPersistence* on the PublicClientApplication, MSAL will call *beforeCacheAccess()* before accessing the cache and *afterCacheAccess()* after accessing the cache. 
+// By setting *TokenPersistence* on the PublicClientApplication, MSAL will call *beforeCacheAccess()* before accessing the cache and *afterCacheAccess()* after accessing the cache. 
+PublicClientApplication app = 
+PublicClientApplication.builder("my_client_id").setTokenCacheAccessAspect(persistenceAspect).build(); 
 
 ```
 
