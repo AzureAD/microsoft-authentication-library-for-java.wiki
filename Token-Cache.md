@@ -66,13 +66,8 @@ String dataToInitCache = readResource(this.getClass(), "/cache_data/serialized_c
 
 ITokenCacheAccessAspect persistenceAspect = new TokenPersistence(dataToInitCache);
 
-PublicClientApplication app = PublicClientApplication.builder("my_client_id").setTokenCacheAccessAspect(persistenceAspect).build();
+PublicClientApplication app = PublicClientApplication.builder("my_client_id").setTokenCacheAccessAspect(persistenceAspect).build(); // By setting *TokenPersistence* on the PublicClientApplication, MSAL will call *beforeCacheAccess()* before accessing the cache and *afterCacheAccess()* after accessing the cache. 
 
 ```
-Steps - 
-1) Above, *readResource()* loads the Token Cache string from file. This String should be in the format output by the *PublicClientApplication*. 
-1) Create *ITokenCacheAccessAspect* by providing your own implementation. 
-1) Set the *ITokenCacheAccessAspect* to the *PublicClientApplication* object by calling *setTokenCacheAccessAspect*. 
 
 
-By setting *TokenPersistence* on the PublicClientApplication, MSAL will call *beforeCacheAccess()* before accessing the cache and *afterCacheAccess()* after accessing the cache. 
