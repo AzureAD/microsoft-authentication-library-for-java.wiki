@@ -8,6 +8,7 @@
 - [IAuthenticationResult](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/IAuthenticationResult)
 - [Calling a protected API](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Using-the-acquired-token-to-call-a-protected-Web-API)
 - [B2C](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/AAD-B2C-specifics)
+- [Token Cache](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Token-Cache)
 - [Claims Challenge](https://docs.microsoft.com/en-us/azure/active-directory/develop/conditional-access-dev-guide)
 
 ### Configure, build, and test
