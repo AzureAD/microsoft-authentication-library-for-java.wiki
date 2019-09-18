@@ -4,7 +4,7 @@ In general the way to acquire a token is different depending on if the applicati
 ### MSAL4J caches tokens
 For both Public client and confidential client applications, MSAL maintains a token cache, and applications should try to get a token from the cache first before any other means, except in the case of [client credentials](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Credentials), which does look at the cache by itself. 
 
-To be able to make use of the cache, the application needs to customize the [token cache serialization](token-cache-serialization)
+To be able to make use of the cache, the application needs to customize the [token cache serialization](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Token-Cache)
 
 ### Token acquisition methods
 
