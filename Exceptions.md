@@ -49,6 +49,4 @@ MSAL exposes a `reason` field, which you can read to provide a better user exper
                 // Log and handle exception accordingly
             }
         }
-
-
 ```
