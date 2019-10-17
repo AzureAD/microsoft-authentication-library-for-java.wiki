@@ -1,4 +1,4 @@
-Active Directory Federation Services (AD FS) in Windows Server enables you to add OpenID Connect and OAuth 2.0 based authentication and authorization to applications you are developing. Those applications can, then, authenticate users directly against AD FS. For more information, read [AD FS Scenarios for Developers](https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/overview/ad-fs-scenarios-for-developers).
+Active Directory Federation Services (AD FS) in Windows Server enables you to add OpenID Connect and OAuth 2.0 based authentication and authorization to applications you are developing. Those applications can authenticate users directly against AD FS. For more information, read [AD FS Scenarios for Developers](https://docs.microsoft.com/en-us/windows-server/identity/ad-fs/overview/ad-fs-scenarios-for-developers).
 
 
 There are usually two ways of authenticating against AD FS:
@@ -6,7 +6,7 @@ There are usually two ways of authenticating against AD FS:
 - MSAL talks to Azure Active Directory, which then federates to AD FS.
 - MSAL talks directly to an AD FS authority. 
 
-MSAL4J currently only supports federating to AD FS through Azure AD, but there are plans to add support for directly authentication against AD FS 2019. To track progress of this feature, reference this [issue](https://github.com/AzureAD/microsoft-authentication-library-for-java/issues/51)
+MSAL4J currently only supports federating to AD FS through Azure AD, but there are plans to add support for directly talking to AD FS 2019. To track progress of this feature, reference this [issue](https://github.com/AzureAD/microsoft-authentication-library-for-java/issues/51)
 
 ## MSAL connects to Azure AD, which is federated with AD FS
 MSAL4J supports connecting to Azure AD, which signs in managed-users (users managed in Azure AD) or federated users (users managed by another identity provider such as AD FS). MSAL4J does not know about the fact that users are federated. As far as it’s concerned, it talks to Azure AD.
