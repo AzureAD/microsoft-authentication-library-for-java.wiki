@@ -8,7 +8,7 @@ There are three type of exceptions: MsalClientException,  MsalServiceException, 
 
 **MsalInteractionRequiredException** is thrown when UI interaction is required for authentication to succeed. 
 
-### MsalUiRequiredException
+### MsalInteractionRequiredException
 One of common status codes returned from MSAL4J when calling `AcquireTokenSilently()` is `InvalidGrantError`. This status code means that the application should call the authentication library again, but in interactive mode (Using AuthorizationCodeParameters or DeviceCodeParameters for public client applications). This is because additional user interaction is required before an authentication token can be issued.
 
 Most of the time when AcquireTokenSilently fails, it is because the token cache doesn't have tokens matching your request. Access tokens expire in 1 hour, and AcquireTokenSilently will try to fetch a new one based on a refresh token (in OAuth2 terms, this is the "Refresh Token' flow). This flow can also fail for various reasons, for example if a tenant admin configures more stringent login policies.
