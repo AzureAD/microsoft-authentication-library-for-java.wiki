@@ -23,8 +23,8 @@ ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A n
 | ADAL4J method| MSAL4J method|
 |------|-------|
 |acquireToken(String resource, ClientCredential credential, AuthenticationCallback callback) | acquireToken(ClientCredentialParameters)|
-|String resource, ClientAssertion assertion, AuthenticationCallback callback|acquireToken(ClientCredentialParameters)|
-|String resource, AsymmetricKeyCredential credential, AuthenticationCallback callback|acquireToken(ClientCredentialParameters)|
+|acquireToken(String resource, ClientAssertion assertion, AuthenticationCallback callback)|acquireToken(ClientCredentialParameters)|
+|acquireToken(String resource, AsymmetricKeyCredential credential, AuthenticationCallback callback)|acquireToken(ClientCredentialParameters)|
 |acquireToken(String resource, String clientId, String username, String password, AuthenticationCallback callback)| acquireToken(UsernamePasswordParameters)|
 |acquireToken(String resource, String clientId, String username, String password=null, AuthenticationCallback callback)|acquireToken(IntegratedWindowsAuthenticationParameters)|
 |acquireToken(String resource, UserAssertion userAssertion, ClientCredential credential, AuthenticationCallback callback)| acquireToken(OnBehalfOfParameters)|
