@@ -13,7 +13,7 @@ Then run:
 - `mvn clean`
 - `mvn package`
 
-You should now have a "target" directory with msal4j-0.2.0-preview.jar
+You should now have a "target" directory with msal4j-x.x.x-preview.jar
 
 ## Run tests
 
