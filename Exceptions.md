@@ -8,6 +8,9 @@ There are three type of exceptions: MsalClientException,  MsalServiceException, 
 
 **MsalInteractionRequiredException** is thrown when UI interaction is required for authentication to succeed. 
 
+### MsalServiceException
+MsalServiceException exposes HTTP headers returned the requests to the STS. You can access them by `MsalServiceException.headers()`
+
 ### MsalInteractionRequiredException
 One of common status codes returned from MSAL4J when calling `AcquireTokenSilently()` is `InvalidGrantError`. This status code means that the application should call the authentication library again, but in interactive mode (Using AuthorizationCodeParameters or DeviceCodeParameters for public client applications). This is because additional user interaction is required before an authentication token can be issued.
 
