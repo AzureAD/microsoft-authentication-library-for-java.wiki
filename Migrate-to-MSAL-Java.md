@@ -19,6 +19,7 @@ ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A n
 - ADAL4J uses `AuthenticationContext` as the representation of your connection to the Security Token Service (STS) or authorization server, through an Authority. On the contrary, MSAL4J is designed around client applications. It provides two separate classes: PublicClientApplication and ConfidentialClientApplication 
 
 - Acquiring Tokens: 
+
 | ADAL4J method| MSAL4J method|
 |------|-------|
 |acquireToken() | acquireToken(ClientCredentialParameters)|
