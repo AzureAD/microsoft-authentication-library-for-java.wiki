@@ -16,7 +16,7 @@ ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A n
 
 ## Core classes
 
-- ADAL4J uses `AuthenticationContext` as the representation of your connection to the Security Token Service (STS) or authorization server, through an Authority. On the contrary, MSAL4J is designed around client applications. It provides two separate classes: PublicClientApplication and ConfidentialClientApplication 
+- ADAL4J uses `AuthenticationContext` as the representation of your connection to the Security Token Service (STS) or authorization server, through an Authority. On the contrary, MSAL4J is designed around client applications. It provides two separate classes: `PublicClientApplication` and `ConfidentialClientApplication` 
 
 - Acquiring Tokens: 
 
@@ -34,7 +34,7 @@ ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A n
 ## IAccount not IUser
 ADAL4J manipulated users. However, a user is a human or a software agent, but it can possess/own/be responsible for one or more accounts in the Microsoft identity system (several Azure AD accounts, Azure AD B2C, Microsoft personal accounts).
 
-MSAL4J now defines the concept of Account (through the IAccount interface). This breaking change provides the right semantics: the fact that the same user can have several accounts, in different Azure AD directories. Also MSAL4J provides better information in guest scenarios, as home account information is provided.
+MSAL4J now defines the concept of Account (through the `IAccount` interface). This breaking change provides the right semantics: the fact that the same user can have several accounts, in different Azure AD directories. Also MSAL4J provides better information in guest scenarios, as home account information is provided.
 
 ## Cache persistence
 ADAL4J did not have support for token cache. 
