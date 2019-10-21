@@ -12,6 +12,7 @@
 - [Token Cache](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Token-Cache)
 - [Claims Challenge](https://docs.microsoft.com/en-us/azure/active-directory/develop/conditional-access-dev-guide)
 - [Exceptions](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Exceptions)
+- [Migrate from ADAL](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Migrate-to-MSAL-Java)
 
 ### Configure, build, and test
 - [Build with Maven](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Maven)
@@ -28,6 +29,6 @@
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases)
 
 ### Other resources
-- [MSAL Reference Documentation]()
+- [MSAL Reference Documentation](https://javadoc.io/doc/com.microsoft.azure/msal4j)
 - [Code Samples]()
 - [Azure AD Developer guide](https://aka.ms/aaddev)
