@@ -60,3 +60,49 @@ However, the v2.0 endpoint (used by MSAL) emits the version of the token that th
 For more information about v1.0 and v2.0 tokens, see [Azure Active Directory access tokens](https://docs.microsoft.com/en-us/azure/active-directory/develop/access-tokens)
 
 ## ADAL to MSAL migration
+
+In ADAL4J the refresh tokens were exposed allowing you to develop solutions around the use of these tokens by caching them and using AcquireTokenByRefreshToken(). Some of those solutions were used in scenarios such as:
+
+- Long running services that do actions including refreshing dashboards on behalf of the users whereas the users are no longer connected.
+- WebFarm scenarios for enabling the client to bring the RT to the web service (caching is done client side, encrypted cookie, and not server side)
+
+MSAL4J does not expose refresh tokens for security reasons. Instead, MSAL handles refreshing tokens for you.
+
+Fortunately, MSAL4J has an API that allows you to migrate your previous refresh tokens (acquired with ADAL) into the ClientApplication: `acquireToken(RefreshTokenParameters)`. 
+
+With this method, you can provide the previously used refresh token along with any scopes (resources) you desire. The refresh token will be exchanged for a new one and cached into your application.
+
+This code snippet shows some migration code in a confidential client application. 
+
+```
+String rt = GetCachedRefreshTokenForSIgnedInUser(); // Get refresh token from where you have them stored
+String scope = "SCOPE_FOR_REFRESH_TOKEN";
+
+RefreshTokenParameters parameters = RefreshTokenParameters.builder(scopes, rt).build();
+
+PublicClientApplication app = PublicClientApplication.builder(CLIENT_ID) // ClientId for your application
+                .authority(AUTHORITY)  //plug in your authority
+                .build();
+
+IAuthenticationResult result = app.acquireToken(parameters);
+```
+
+You will see an access token and ID token returned in your `IAuthenticationResult` while your new refresh token is stored in the cache.`
+
+You will also see that the application now contains an IAccount. 
+
+```
+Set<IAccount> accounts =  app.getAccounts().join();
+
+```
+
+When you'd like to use the tokens that are now in the cache (), you can call:
+
+```
+
+SilentParameters parameters = SilentParameters.builder(scope, accounts.iterator().next()).build(); 
+IAuthenticationResult result = app.acquireToken(parameters); 
+
+```
+
+
