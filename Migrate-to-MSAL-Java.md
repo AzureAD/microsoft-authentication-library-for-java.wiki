@@ -28,7 +28,7 @@ ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A n
 |acquireToken(String resource, UserAssertion userAssertion, ClientCredential credential, AuthenticationCallback callback)| acquireToken(OnBehalfOfParameters)|
 |acquireTokenByAuthorizationCode() | acquireToken(AuthorizationCodeParameters) |
 | acquireDeviceCode() and acquireTokenByDeviceCode()| acquireToken(DeviceCodeParameters)|
-|acquireTokenByRefreshToken()| acquireToken(SilenParameters)|
+|acquireTokenByRefreshToken()| acquireTokenSilently(SilentParameters)|
 
 
 ## IAccount not IUser
