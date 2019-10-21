@@ -18,7 +18,7 @@ MSAL4J (Microsoft Authentication Library for Java) is an authentication library 
 ## Roadmap
 Date | Release | Main features 
 -----| ------- | ---------|
-Coming Soon| MsalVnext  | Support for ADFS2019, managed service identities, interactive authentication using system browser
+Coming Soon| MsalVnext  | Support for ADFS2019, interactive authentication using system browser
 Coming Soon | 0.6.0-preview | [Milestone 0.6.0-preview](https://github.com/AzureAD/microsoft-authentication-library-for-java/milestone/2)
 07/2019 | 0.5.0-preview | Improved JavaDoc reference, Exceptions, added cache lookup to client credentials grant 
 06/2019 | 0.4.0-preview | Exposed AcquireToken by refresh token 
