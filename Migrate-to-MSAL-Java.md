@@ -96,7 +96,7 @@ Set<IAccount> accounts =  app.getAccounts().join();
 
 ```
 
-When you'd like to use the tokens that are now in the cache (), you can call:
+When you'd like to use the tokens that are now in the cache, you can call:
 
 ```
 
