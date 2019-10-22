@@ -5,7 +5,7 @@ Both Microsoft Authentication Library for Java (MSAL4J) and Azure AD Authenticat
 - Your application can enable incremental consent, and supporting conditional access is easier
 - You benefit from the innovation.
 
-MSAL4J is now the recommended auth library to use with the Microsoft identity platform. No new features will be implemented on ADAL4J. The efforts are focused on improving MSAL.
+MSAL4J is now the recommended auth library to use with the Microsoft identity platform. No new features will be implemented on ADAL4J. All efforts will be towards improving MSAL.
 
 ## Differences 
 
