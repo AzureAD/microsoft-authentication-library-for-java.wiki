@@ -12,7 +12,7 @@ MSAL4J is now the recommended auth library to use with the Microsoft identity pl
 If you are already familiar with the Azure AD for developers (v1.0) endpoint (and ADAL4J), you might want to read [What's different about the Microsoft identity platform (v2.0) endpoint?](https://docs.microsoft.com/en-us/azure/active-directory/develop/azure-ad-endpoint-comparison).
 
 ## Scopes not resources
-ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A number of MSAL4J Parameter (`UsernamePasswordParameters`, `ClientCredentialParameters`, `DeviceCodeFlowParameters`, etc) classes require a parameter called scopes(Set<String> scopes). This parameter is a simple list of strings that declare the desired permissions and resources that are requested. Well known scopes are the [Microsoft Graph's scopes](https://docs.microsoft.com/en-us/graph/permissions-reference).
+ADAL4J acquires tokens for resources, but MSAL4J acquires tokens for scopes. A number of MSAL4J Parameter (`UsernamePasswordParameters`, `ClientCredentialParameters`, `DeviceCodeFlowParameters`, etc) classes require a parameter called scopes(`Set<String> scopes`). This parameter is a simple list of strings that declare the desired permissions and resources that are requested. Well known scopes are the [Microsoft Graph's scopes](https://docs.microsoft.com/en-us/graph/permissions-reference).
 
 ## Core classes
 
@@ -89,7 +89,7 @@ PublicClientApplication app = PublicClientApplication.builder(CLIENT_ID) // Clie
 IAuthenticationResult result = app.acquireToken(parameters);
 ```
 
-You will see an access token and ID token returned in your `IAuthenticationResult` while your new refresh token is stored in the cache.`
+You will see an access token and ID token returned in your `IAuthenticationResult` while your new refresh token is stored in the cache.
 
 You will also see that the application now contains an IAccount. 
 
