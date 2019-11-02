@@ -45,7 +45,7 @@ MSAL exposes a `reason` field, which you can read to provide a better user exper
 
             result = application.acquireTokenSilently(parameters).join();
         }
-        catch (MsalException ex){
+        catch (Exception ex){
             if(ex instanceof MsalInteractionRequiredException){
                 // AcquireToken by either AuthorizationCodeParameters or DeviceCodeParameters
             } else{
