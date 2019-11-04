@@ -1,6 +1,6 @@
 MSAL for Java uses the [Simple Logging Facade for Java](http://www.slf4j.org/) (SLF4J) to abstract the logging framework. SLF4J serves as a simple facade or abstraction for various logging frameworks, such as java.util.logging, logback and log4j. SLF4J allows the end-user to plug in the desired logging framework at deployment time.
 
-For example, if using logback, you would add the logback dependency to the pom file: 
+For example, if you application is using logback, you would add the logback dependency to the pom file of your application: 
 
 ```xml
         <dependency>
@@ -19,7 +19,7 @@ and add the logback configuration file:
 </configuration>
 ```
 
-SLF4J would automatically bind to logback at deployment time, and you would see logs being written to console. 
+SLF4J would automatically bind to logback at deployment time, and you would see MSAL logs being written to console. 
 
 ### Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
 By default, MSAL logging does not capture or log any PII or OII. The library allows app developers to turn this on by configuring logPii on the client application builder. By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements.
