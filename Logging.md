@@ -1,6 +1,6 @@
 MSAL for Java uses the [Simple Logging Facade for Java](http://www.slf4j.org/) (SLF4J) to abstract the logging framework. SLF4J serves as a simple facade or abstraction for various logging frameworks, such as java.util.logging, logback and log4j. SLF4J allows the end-user to plug in the desired logging framework at deployment time.
 
-For example, if you application is using logback, you would add the logback dependency to the pom file of your application: 
+For example, to use logback as the logging framework in you application, you would add the logback dependency to the pom file of your application: 
 
 ```xml
         <dependency>
