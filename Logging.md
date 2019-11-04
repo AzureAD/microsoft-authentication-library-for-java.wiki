@@ -19,7 +19,7 @@ and add the logback configuration file:
 </configuration>
 ```
 
-SLF4J would automatically bind to logback at deployment time. 
+SLF4J would automatically bind to logback at deployment time, and you would see logs being written to console. 
 
 ### Personal Identifiable Information (PII) & Organizational Identifiable Information (OII)
 By default, MSAL logging does not capture or log any PII or OII. The library allows app developers to turn this on by configuring logPii on the client application builder. By turning on PII or OII, the app takes responsibility for safely handling highly-sensitive data and complying with any regulatory requirements.
