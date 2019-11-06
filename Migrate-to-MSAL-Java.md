@@ -66,7 +66,7 @@ For more information about v1.0 and v2.0 tokens, see [Azure Active Directory acc
 In ADAL4J the refresh tokens were exposed allowing you to develop solutions around the use of these tokens by caching them and using AcquireTokenByRefreshToken(). Some of those solutions were used in scenarios such as:
 
 - Long running services that do actions including refreshing dashboards on behalf of the users whereas the users are no longer connected.
-- WebFarm scenarios for enabling the client to bring the RT to the web service (caching is done client side, encrypted cookie, and not server side)
+- WebFarm scenarios for enabling the client to bring the refresh token to the web service (caching is done client side, encrypted cookie, and not server side)
 
 MSAL4J does not expose refresh tokens for security reasons. Instead, MSAL handles refreshing tokens for you.
 
