@@ -78,7 +78,7 @@ This code snippet shows some migration code in a confidential client application
 
 ```
 String rt = GetCachedRefreshTokenForSIgnedInUser(); // Get refresh token from where you have them stored
-String scope = "SCOPE_FOR_REFRESH_TOKEN";
+Set<String> scope = Collections.singleton("SCOPE_FOR_REFRESH_TOKEN");
 
 RefreshTokenParameters parameters = RefreshTokenParameters.builder(scopes, rt).build();
 
