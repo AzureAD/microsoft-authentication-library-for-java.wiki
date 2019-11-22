@@ -1,6 +1,6 @@
 ## Telemetry Callback
 
-You can register a callback to get telemetry from the authentication flow that you conducting. To register a callback, you first define a method that receives the telemetry events. Telemetry events are sent back as `List<HashMap<String, String>>` 
+You can register a callback to get telemetry from the authentication flow that you are conducting. To register a callback, you first define a method that receives the telemetry events. Telemetry events are sent back as `List<HashMap<String, String>>` .
 
 ```
 public class Telemetry {
@@ -23,7 +23,7 @@ public class Telemetry {
 
 ```
 
-Then register you telemetry consumer with the client application: 
+Then register your telemetry consumer with the client application:
 
 ```
         PublicClientApplication app = PublicClientApplication.builder(APP_ID)
@@ -32,5 +32,3 @@ Then register you telemetry consumer with the client application:
                 .build();
 
 ```
-
-

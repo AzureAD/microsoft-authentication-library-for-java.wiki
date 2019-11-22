@@ -1,30 +1,21 @@
 ### Introduction
 
-MSAL4J can be used to acquire tokens for a protected API. Tokens can be acquired for a number of **application types**: Desktop applications, Web applications, Web APIs, and applications running on devices that don't have a browser (or iot). Applications tend to be separated into two categories. 
+MSAL4J can be used by applications to acquire tokens to access a protected API. Tokens can be acquired by a different **application types**: Desktop applications, Web applications, Web APIs, and applications running on devices that don't have a browser (such as IoT). In MSAL4J, applications are categorized as follows:
 
-- Public client applications (Desktop) use the [PublicClientApplication](Client-Applications#public-client-and-confidential-client-applications) class
-- Confidential client applications (Web apps, Web APIs, and daemon applications - desktop or Web). These type of apps use the [ConfidentialClientApplication](Client-Applications#public-client-and-confidential-client-applications)
+- Public client applications (Desktop). These type of apps cannot store app secrets securely.
+- Confidential client applications (Web apps, Web APIs, and daemon applications). These type of apps securely store a secret registered with Azure AD.
 
-MSAL4J supports acquiring tokens either in the name of a user, or, (and only for confidential client applications), in the name of the application itself (for no user). In that case the confidential client application shares a secret with Azure AD
+Learn more details about instantiating and configuring the above in [Client applications](Client-Applications) topic.
+MSAL4J supports acquiring tokens either in the name of a user, or, in the name of the application itself (without a user). In the latter case, a confidential client application must be used.
 
-MSAL4J can be used in applications running on different operations systems (Windows, Linux, Mac). Scenarios might differ depending on platform. 
+MSAL4J can be used in applications running on different operating systems (Windows, Linux, Mac). Scenarios might differ depending on the platform.
 
-#### Web Application signing in a user and calling a Web API in the name of the user
+Here are the key scenarios supported by MSAL4J. You can read the detailed explanations with MSAL4J code usage by following the links.
 
-To call the Web API in the name of the user you'll use a ConfidentialClientApplication, leveraging the [Authorization code flow](Acquiring-tokens-with-authorization-codes-on-web-apps), then storing the acquired token in the token cache, and [acquiring a token silenttly](https://github.com/AzureAD/microsoft-authentication-library-for-dotnet/wiki/AcquireTokenSilentAsync-using-a-cached-token#recommended-call-pattern-in-web-apps-using-the-authorization-code-flow-to-authenticate-the-user) from the cache when needed. MSAL refreshes the token if needed.
+- [Web application that signs in users](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-web-app-sign-user-overview)
+- [Web Application signing in a user and calling a Web API in the name of the user](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-web-app-call-api-overview)
+- [Desktop application calling a Web API in the name of the signed-in user](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-overview)
+- [Desktop/service daemon application calling Web API without a user](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-daemon-overview)
+- [Application without a browser, or IOT application calling an API in the name of the user](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=dotnet#command-line-tool-without-web-browser)
 
-#### Desktop application calling a Web API in the name of the signed-in user
-
-For desktop applications, acquisition of tokens interactively is not available. If you want to provide interactive sign-in for a desktop application, you could let the application present to the user a code and a URL to go to sign-in interactively (See Device Code Flow)
-
-For desktop applications running on Windows, it's also possible for applications running on computers joined to a Windows domain or AAD joined to acquire a token silently by using [Integrated Windows Authentication](https://aka.ms/msal-net-iwa)
-
-Finally, and although it's not recommended, you can use [Username/Password](https://aka.ms/msal-net-up) in public client applications; It's still needed in some scenarios (like DevOps), but beware that using it will impose constraints on your application. For instance it won't be able to sign-in user who need to perform Multi Factor Authentication (conditional access) and it won't enable your application to benefit from Sigle Sign On. It's also against the principles of modern authentication and is only provided for legacy reasons.
-
-#### Desktop/service daemon application calling Web API in without a user (in its own name)
-
-You can write a daemon app acquiring a token for the app on top using a ConfidentialClientApplication's [client credentials](Client-credential-flows) acquisition methods. These suppose that the app has previously registered a secret (application password or certificate) with Azure AD, which it then shares with this call.
-
-#### Application without a browser, or iOT application calling an API in the name of the user 
-
-Applications running on a device without a browser will still be able to call an API in the name of a user, after having the user sign-in on another device which has a Web browser. For this you'll need to use the [Device Code flow](Device-Code-Flow)
+Can't find the scenario you are looking for? Check out the [supported scenarios and platforms](https://docs.microsoft.com/en-us/azure/active-directory/develop/authentication-flows-app-scenarios#scenarios-and-supported-platforms-and-languages) across MSALs.
