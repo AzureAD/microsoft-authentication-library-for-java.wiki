@@ -1,6 +1,6 @@
-## MSAL lets you provide your own Http client for supporting fine grained configurations.
+### MSAL lets you provide your own Http client for supporting fine grained configurations.
 
-Do use a custom Http client, you'll first need to implement `IHttpClient`. This class, which we will class `HttpClientAdapter` for the remainder of this document, should implement a method `send`. `send` should take in the `HttpRequest` composed by MSAL, execute it, and then construct `IHttpResponse` with the results of the execution.
+To use a custom Http client, you'll need to implement `IHttpClient`. This class, which we will class `HttpClientAdapter`, should implement `send`, which takes in the `HttpRequest` composed by MSAL, executes it, and then constructs `IHttpResponse` with the results of the execution.
 
 
 ```Java
@@ -31,15 +31,16 @@ class OkHttpClientAdapter implements IHttpClient{
 
 Once `HttpClientAdapter` has been implemented, it can be set on the client application for which you would like to use it.
 
-
 ```Java
+
+        IHttpClient httpClient = new OkHttpClientAdapter();
         PublicClientApplication pca = PublicClientApplication.builder(
                 labResponse.getAppId()).
                 authority(AUTHORITY).
-                httpClient( new OkHttpClientAdapter()).
+                httpClient(httpClient).
                 build();
 ``` 
 
-
+All Http requests will now be routed through `httpClient`.
 
 
