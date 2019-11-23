@@ -2,7 +2,6 @@
 
 Do use a custom Http client, you'll first need to implement `IHttpClient`. This class, which we will class `HttpClientAdapter` for the remainder of this document, should implement a method `send`. `send` should take in the `HttpRequest` composed by MSAL, execute it, and then construct `IHttpResponse` with the results of the execution.
 
-Once `HttpClientAdapter` has been implemented, it can be set on the client application for which you would like to use it.
 
 ```Java
 class OkHttpClientAdapter implements IHttpClient{
@@ -29,6 +28,8 @@ class OkHttpClientAdapter implements IHttpClient{
     }
 
 ```
+
+Once `HttpClientAdapter` has been implemented, it can be set on the client application for which you would like to use it.
 
 
 ```Java
