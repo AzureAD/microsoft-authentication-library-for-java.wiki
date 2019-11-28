@@ -11,7 +11,7 @@ With the exception of:
 
 For details about the supported scenarios see [Scenarios](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Scenarios).
 
-### Added value by using MSAL4J over OAuth libraries or coding against the protocol?
+### Added value by using MSAL4J over OAuth libraries or coding against the protocol
 MSAL4J is a token acquisition library. Depending on your scenario it provides you with various way of getting a token, with a consistent API for a number of platforms.
 It also adds value by:
 - maintaining a **token cache** and **refreshes tokens** for you when they are close to expire.

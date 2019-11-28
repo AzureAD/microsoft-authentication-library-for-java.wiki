@@ -25,6 +25,6 @@ Follow the topics below for detailed explanation with MSAL4J code usage for each
 
 ### MSAL4J caches tokens
 
-For both Public client and Confidential client applications, MSAL maintains a token cache, and applications should try to get a token from the cache first before any other means (except in the case of [client credentials](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-daemon-acquire-token?tabs=java#acquiretokenforclient-api), which looks at the cache by itself). take a look at the [recommended pattern](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java) for token acquisition.
+For both Public client and Confidential client applications, MSAL maintains a token cache, and applications should try to get a token from the cache first before any other means (except in the case of [client credentials](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-daemon-acquire-token?tabs=java#acquiretokenforclient-api), which looks at the cache by itself). Take a look at the [recommended pattern](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java) for token acquisition.
 
 To be able to make use of the cache, the application needs to customize the [token cache serialization](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-java-token-cache-serialization).
