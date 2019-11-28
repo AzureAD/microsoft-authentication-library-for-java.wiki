@@ -22,6 +22,7 @@
 - [ADFS Support](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Active-Directory-Federation-Services-(AD-FS)-Support)
 - [National Clouds](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/National-Clouds)
 - [Telemetry](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Telemetry)
+- [Configuring Http Client](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Configure-Http-Client)
 
 ### FAQ & Common Issues
 - [FAQS](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/FAQs)
