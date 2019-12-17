@@ -30,6 +30,7 @@
 ### News
 - [Releases](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases)
 - [MSAL Java 1.0.0 Public Preview](msal-java-1-release)
+- [MSAL Java is generally available](https://developer.microsoft.com/en-us/identity/blogs/microsoft-authentication-libraries-for-java-and-python-are-now-generally-available/)
 
 ### Other resources
 - [MSAL Java Reference Documentation](http://javadoc.io/doc/com.microsoft.azure/msal4j)
