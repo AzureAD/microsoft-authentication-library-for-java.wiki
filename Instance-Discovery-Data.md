@@ -1,10 +1,10 @@
-# Providing your own instance discovery Metadata
+# Providing your own instance discovery metadata
 
 ## Context
 
-MSAL performs instance discovery before any `acquireToken()` or `GetAccount()` API calls. The information received from this endpoint is used to get the OpenId metadata endpoint and authority aliases used in the token cache, among other things (these details are not important, as MSAL4J abstracts them from customers). 
+MSAL4J performs instance discovery before any `acquireToken()` or `GetAccount()` API calls. The request is used to get the OpenId metadata endpoint and authority aliases used in the token cache, among other things (these details are not important, as MSAL4J abstracts them from customers). 
 
-MSAL4J caches this metadata in memory to avoid having to make this network call every time. In this scenario, the first API call will make a network request, the data will be cached, and MSAL will continue to use the cached data for the lifetime of the process. 
+MSAL4J caches this metadata in-memory to avoid having to make this network call every time. In this scenario, the first API call will make a network request, the data will be cached, and MSAL will continue to use the cached data for the lifetime of the process. 
 
 In scenarios where an application creates a new process for each operation (for instance in some CLI tools), no data instance discovery data is available in the in-memory cache, and the library will always have to make a network call. For certain applications, this behavior can be undesirable for performance reasons, specifically if the application is making a call to `acquireTokenSilently()` or `getAccounts()`, where the tokens or accounts are already on the client, and thus the instance discovery request is the biggest source of latency. 
 
@@ -18,7 +18,7 @@ Make an HTTP GET to `https://{host}/common/discovery/instance?api-version=1.1&au
 `{host}` - host of your authority. For example, login.microsoftonline.com
 '{authorizeEndpoint}' - Authorization endpoint 
 
-For example - ``
+For example - `https://login.microsoftonline.com/common/discovery/instance?api-version=1.1&authorization_endpoint=https://login.microsoftonline.com/organizations/oauth2/v2.0/authorize`
 
 This will return a JSON formatted blob similar to: 
 
