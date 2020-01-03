@@ -16,7 +16,8 @@ To do this:
 Make an HTTP GET to `https://{host}/common/discovery/instance?api-version=1.1&authorization_endpoint={authorizeEndpoint}`
 
 `{host}` - host of your authority. For example, login.microsoftonline.com
-'{authorizeEndpoint}' - Authorization endpoint 
+
+`{authorizeEndpoint}` - Authorization endpoint 
 
 For example - `https://login.microsoftonline.com/common/discovery/instance?api-version=1.1&authorization_endpoint=https://login.microsoftonline.com/organizations/oauth2/v2.0/authorize`
 
