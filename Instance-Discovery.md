@@ -2,7 +2,7 @@
 
 ## Context
 
-MSAL4J performs instance discovery before any `acquireToken()` or `GetAccount()` API calls. The request is used to get the OpenId metadata endpoint and authority aliases used in the token cache, among other things (these details are not important, as MSAL4J abstracts them from customers). 
+MSAL4J performs instance discovery before any `acquireToken()` or `GetAccount()` API calls. The request is used to get the OpenId metadata endpoint and authority aliases used in the token cache, among other things (these details are not important, as MSAL4J abstracts them from developers). 
 
 MSAL4J caches this metadata in-memory to avoid having to make this network call every time. In this scenario, the first API call will make a network request, the data will be cached, and MSAL will continue to use the cached data for the lifetime of the process. 
 
