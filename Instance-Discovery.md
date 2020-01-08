@@ -88,6 +88,5 @@ You can then store this information and pass it in when building a `PublicClient
 Keep in mind: 
 
 - The data passed in must be valid JSON
-- The data must contain the "tenant_discovery_endpoint" key
 - When using this feature, the customer is responsible for storing the data and refreshing it appropriately
 - MSAL already caches this data. This only reduces latency in scenarios where the application is creating a new process for each operation.
