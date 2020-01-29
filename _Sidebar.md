@@ -23,6 +23,7 @@
 - [National Clouds](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/National-Clouds)
 - [Telemetry](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Telemetry)
 - [Configuring Http Client](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Configure-Http-Client)
+- [Handle SameSite cookie changes on Chrome](https://docs.microsoft.com/en-us/azure/active-directory/develop/howto-handle-samesite-cookie-changes-chrome-browser?tabs=java)
 
 ### FAQ & Common Issues
 - [FAQS](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/FAQs)
