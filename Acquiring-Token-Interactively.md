@@ -1,16 +1,30 @@
-MSAL supports acquiring tokens interactively on public clients through use of the system OS browser.
+
 
 ## System Browser
-MSAL will start the system browser as a separate process. MSAL does have have control over this browser, but once the user finishes authenticaiton, the web page is redirected in such a way such that MSAL can intercept the response from the authority. 
 
-MSAL cannot detect if the user navigates away or simply closes the browser. Apps using this technique are encouraged to define a timeout. We recommend a timeout of at least a few minutes to take into account cases where the user is prompted to change password or perform 2FA. 
+MSAL supports acquiring tokens interactively on public clients through use of the system OS browser. MSAL will start the system browser as a separate process, and open the authorization URL. MSAL does have have control over this browser, but once the user finishes authentication, the web page is redirected in such a way such that MSAL can intercept the response from the authority. 
+
+MSAL will listen on "http://localhost:port" and intercept the code that authority sends when the user is done authenticating. MSAL cannot detect if the user navigates away or simply closes the browser. Apps using this technique are encouraged to define a timeout. We recommend a timeout of at least a few minutes to take into account cases where the user is prompted to change password or perform 2FA. 
 
 ## How to use the default OS browser
 
-MSAL needs to listen on "http://localhost:port" and intercept the code that authority sends when the user is done authenticating. 
+During app registration, configure `http://localhost` as a redirect URI. In the case of B2C, you will need to register a specific port `http://locahost:port`.
 
-To achieve this:
-- During app registration, configure `http://localhost` as a redirect URI. In the case of B2C, you will need to register `http://locahost:port`. 
+```java
+        PublicClientApplication publicClientApplication =
+                PublicClientApplication
+                        .builder(CLIENT_ID)
+                        .authority(AUTHORITY)
+                        .build();
+
+        InteractiveRequestParameters parameters = InteractiveRequestParameters
+                .builder(new URI("http://localhost"))
+                .scopes(scope)
+                .build();
+
+        IAuthenticationResult result = publicClientApplication.acquireToken(parameters).join();
+
+```
 
  ## Customizing the experience 
 
@@ -57,23 +71,6 @@ You can also customize the HTML message that the user sees after authenticating 
 
 ```
 
-## Sample Interactive request
-
-```java
-        PublicClientApplication publicClientApplication =
-                PublicClientApplication
-                        .builder(CLIENT_ID)
-                        .authority(AUTHORITY)
-                        .build();
-
-        InteractiveRequestParameters parameters = InteractiveRequestParameters
-                .builder(new URI("http://localhost"))
-                .scopes(scope)
-                .build();
-
-        IAuthenticationResult result = publicClientApplication.acquireToken(parameters).join();
-
-```
 
 
 
