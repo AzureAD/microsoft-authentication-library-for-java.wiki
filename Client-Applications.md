@@ -13,18 +13,21 @@ Before instantiating your app with MSAL4J,
 
 ### Instantiating a Public Client application
 
-```
-PublicClientApplication app = PublicClientApplication.builder(TestData.PUBLIC_CLIENT_ID)
-        .authority(TestData.AUTHORITY_COMMON)
+```java
+PublicClientApplication app = 
+    PublicClientApplication
+        .builder(PUBLIC_CLIENT_ID)
+        .authority(AUTHORITY)
         .build();
 ```
 
 ### Instantiating a Confidential Client application
 
-```
-ConfidentialClientApplication app = ConfidentialClientApplication.builder(
-        TestData.CONFIDENTIAL_CLIENT_ID,
-        ClientCredentialFactory.create(TestData.CONFIDENTIAL_CLIENT_SECRET))
-        .authority(TestData.TENANT_SPECIFIC_AUTHORITY)
+```java
+IClientCredential credential = ClientCredentialFactory.create(CLIENT_SECRET)
+ConfidentialClientApplication app = 
+    ConfidentialClientApplication
+        .builder(CLIENT_ID, credential)
+        .authority(AUTHORITY)
         .build();
 ```
