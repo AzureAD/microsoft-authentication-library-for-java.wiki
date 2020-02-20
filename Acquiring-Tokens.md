@@ -12,7 +12,7 @@ Follow the topics below for detailed explanation with MSAL4J code usage for each
 
 #### Public client applications:
 
-- Acquire tokens by [authorization code](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java#acquiring-a-token-interactively) after letting the user sign-in through the authorization request URL.
+- Acquire tokens by [authorization code](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Tokens-with-Authorization-codes) after letting the user sign-in through the authorization request URL.
 - It's also possible (but not recommended) to get a token with a [username and password](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java#username--password).
 - For applications running on Windows machines and joined to a domain or to Azure AD, it is possible to acquire a token silently, leveraging [Integrated Windows Authentication (IWA)](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java#integrated-windows-authentication).
 - Finally, for applications running on devices which don't have a web browser, it's possible to acquire a token through the [device code flow](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java#command-line-tool-without-web-browser), which provides the user with a URL and a code. The user goes to a web browser on another device, enters the code and signs-in, and then Azure AD returns back a token to the browser-less device.
