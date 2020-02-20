@@ -23,6 +23,8 @@ PublicClientApplication app =
 
 ### Instantiating a Confidential Client application
 
+You will need a [IClientCredential](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Credentials). 
+
 ```java
 IClientCredential credential = ClientCredentialFactory.create(CLIENT_SECRET)
 ConfidentialClientApplication app = 
