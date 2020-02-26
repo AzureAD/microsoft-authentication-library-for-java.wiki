@@ -15,6 +15,9 @@ Then run:
 
 You should now have a "target" directory with msal4j-x.x.x-preview.jar
 
+To install, run: 
+- `mvn install -DskipITs`
+
 ## Run tests
 
 To run the test suite of the project, run the command:
