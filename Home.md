@@ -22,10 +22,10 @@ The Microsoft Authentication Library for Java (MSAL4J) enables applications to i
 ## Roadmap
 Date | Release | Main features
 -----| ------- | ---------|
-12/2019 | 1.5.0 | Support for throttling instructions, improved authority validation 
-12/2019 | 1.4.0 | Support for acquire token interactive via system browser, authorization url builder 
-12/2019 | 1.3.0 | Support for passing in instance discovery metadata
-12/2019 | 1.2.0 | Support for ADFS 2019 
+05/2020 | 1.5.0 | Support for throttling instructions, improved authority validation 
+03/2020 | 1.4.0 | Support for acquire token interactive via system browser, authorization url builder 
+02/2020 | 1.3.0 | Support for passing in instance discovery metadata
+01/2019 | 1.2.0 | Support for ADFS 2019 
 12/2019| 1.1.0 | Support for custom HTTP client configuration
 12/2019 | 1.0.0 | [GA of MSAL Java](https://developer.microsoft.com/en-us/identity/blogs/microsoft-authentication-libraries-for-java-and-python-are-now-generally-available/)
 11/2019 | 1.0.0 | [Public Preview of MSAL Java](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/msal-java-1-release)
