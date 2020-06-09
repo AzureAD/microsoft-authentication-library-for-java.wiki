@@ -11,7 +11,7 @@ Before acquiring tokens with MSAL4J:
 Follow the topics below for detailed explanation with MSAL4J code usage for each token acquisition method.
 
 #### Public client applications:
-
+- Acquire tokens [interactively with system browser](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Token-Interactively)
 - Acquire tokens by [authorization code](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Acquiring-Tokens-with-Authorization-codes) after letting the user sign-in through the authorization request URL.
 - It's also possible (but not recommended) to get a token with a [username and password](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java#username--password).
 - For applications running on Windows machines and joined to a domain or to Azure AD, it is possible to acquire a token silently, leveraging [Integrated Windows Authentication (IWA)](https://docs.microsoft.com/en-us/azure/active-directory/develop/scenario-desktop-acquire-token?tabs=java#integrated-windows-authentication).
