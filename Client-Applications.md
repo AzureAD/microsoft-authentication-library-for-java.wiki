@@ -14,6 +14,9 @@ Before instantiating your app with MSAL4J,
 ### Instantiating a Public Client application
 
 ```java
+String PUBLIC_CLIENT_ID;
+String AUTHORITY;
+
 PublicClientApplication app = 
     PublicClientApplication
         .builder(PUBLIC_CLIENT_ID)
@@ -23,13 +26,33 @@ PublicClientApplication app =
 
 ### Instantiating a Confidential Client application
 
-You will need a [IClientCredential](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Credentials). 
+You will need either a secret or a certificate, as described in the [Client Credentials page](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Client-Credentials). 
 
+If you have a secret:
 ```java
-IClientCredential credential = ClientCredentialFactory.create(CLIENT_SECRET)
+String PUBLIC_CLIENT_ID;
+String AUTHORITY;
+String CLIENT_SECRET;
+
+IClientCredential credential = ClientCredentialFactory.createFromSecret(CLIENT_SECRET);
 ConfidentialClientApplication app = 
     ConfidentialClientApplication
-        .builder(CLIENT_ID, credential)
+        .builder(PUBLIC_CLIENT_ID, credential)
+        .authority(AUTHORITY)
+        .build();
+```
+
+If you have a certificate:
+```java
+String PUBLIC_CLIENT_ID;
+String AUTHORITY;
+PrivateKey PRIVATE_KEY;  
+X509Certificate PUBLIC_KEY;
+
+IClientCredential credential = ClientCredentialFactory.createFromCertificate(PRIVATE_KEY, PUBLIC_KEY)
+ConfidentialClientApplication app = 
+    ConfidentialClientApplication
+        .builder(PUBLIC_CLIENT_ID, credential)
         .authority(AUTHORITY)
         .build();
 ```
