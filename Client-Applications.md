@@ -49,7 +49,7 @@ String AUTHORITY;
 PrivateKey PRIVATE_KEY;  
 X509Certificate PUBLIC_KEY;
 
-IClientCredential credential = ClientCredentialFactory.createFromCertificate(PRIVATE_KEY, PUBLIC_KEY)
+IClientCredential credential = ClientCredentialFactory.createFromCertificate(PRIVATE_KEY, PUBLIC_KEY);
 ConfidentialClientApplication app = 
     ConfidentialClientApplication
         .builder(PUBLIC_CLIENT_ID, credential)
