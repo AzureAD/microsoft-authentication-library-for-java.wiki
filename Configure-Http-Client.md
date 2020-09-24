@@ -35,7 +35,7 @@ Once `HttpClientAdapter` has been implemented, it can be set on the client appli
 
         IHttpClient httpClient = new OkHttpClientAdapter();
         PublicClientApplication pca = PublicClientApplication.builder(
-                labResponse.getAppId()).
+                APP_ID).
                 authority(AUTHORITY).
                 httpClient(httpClient).
                 build();
