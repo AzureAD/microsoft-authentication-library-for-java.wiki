@@ -2,8 +2,7 @@
 
 You can use MSAL4J to sign-in users with social identities by using [Azure AD B2C](https://aka.ms/aadb2c). AAD B2C is built around the notion of policies. In MSAL4J, specifying a policy translates to providing an authority.
 
-- When you instantiate the Public client application, you need to specify the policy in authority
-- When you want to apply a B2C policy, you need  
+- When you instantiate the client application, you need to specify the policy in authority
 
 ### Authority for a B2C tenant and policy
 
