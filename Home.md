@@ -26,11 +26,11 @@ Mar 25 2022 | [1.11.3](https://github.com/AzureAD/microsoft-authentication-libra
 Feb 9 2022 | [1.11.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.2) | Updated oauth2-oidc-sdk version to address security vulnerability
 Feb 3 2022 | [1.11.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.1) | Fixed Retrofit security vulnerabilities
 Jul 6 2021| [1.11.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.0) | Adds ability to override authority in AcquireToken callsSupport for ADFS 2019 
-12/2019| 1.1.0 | Support for custom HTTP client configuration
-12/2019 | 1.0.0 | [GA of MSAL Java](https://developer.microsoft.com/en-us/identity/blogs/microsoft-authentication-libraries-for-java-and-python-are-now-generally-available/)
-11/2019 | 1.0.0 | [Public Preview of MSAL Java](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/msal-java-1-release)
-10/2019 | 0.7.0-preview | [Milestone 0.7.0-preview](https://github.com/AzureAD/microsoft-authentication-library-for-java/milestone/3)
-10/2019 | 0.6.0-preview | [Milestone 0.6.0-preview](https://github.com/AzureAD/microsoft-authentication-library-for-java/milestone/2)
+Jun 16 2021| [1.10.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.10.1) | Improved behavior when using regional authorities. Scope override issue in OBO flow has been fixed.
+Apr 26 2021 | [1.10.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.10.0) | Instance aware support for interactive requests. Default cache lookup for on-behalf-of and client credential flows.
+Feb 12 2021 |[1.9.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.9.1) | Update com.fasterxml.jackson.core.jackson-databind to 2.12.1
+Feb 2 2021 | [1.9.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/1.9.0) | Add support for Azure region discovery
+Dec 14 2020 | [1.8.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.8.1)| New ClaimsRequest class to allow ID token claims to be requested as part of any token request
 07/2019 | 0.5.0-preview | Improved JavaDoc reference, Exceptions, added cache lookup to client credentials grant
 06/2019 | 0.4.0-preview | Exposed AcquireToken by refresh token
 05/2019 | 0.3.0-preview | FOCI support, Interfaces, Cache compatibility with MSAL .NET, Python  |
