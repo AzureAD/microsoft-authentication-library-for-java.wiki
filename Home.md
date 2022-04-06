@@ -22,6 +22,7 @@ The Microsoft Authentication Library for Java (MSAL4J) enables applications to i
 ## Roadmap
 Date | Release | Main features
 -----| ------- | ---------|
+Releases | [All Releases](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases)|
 Mar 25 2022 | [1.11.3](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.3) | Allow client assertions as callbacks and as per-request parameters 
 Feb 9 2022 | [1.11.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.2) | Updated oauth2-oidc-sdk version to address security vulnerability
 Feb 3 2022 | [1.11.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.1) | Fixed Retrofit security vulnerabilities
@@ -31,8 +32,8 @@ Apr 26 2021 | [1.10.0](https://github.com/AzureAD/microsoft-authentication-libra
 Feb 12 2021 |[1.9.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.9.1) | Update com.fasterxml.jackson.core.jackson-databind to 2.12.1
 Feb 2 2021 | [1.9.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/1.9.0) | Add support for Azure region discovery
 Dec 14 2020 | [1.8.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.8.1)| New ClaimsRequest class to allow ID token claims to be requested as part of any token request
-07/2019 | 0.5.0-preview | Improved JavaDoc reference, Exceptions, added cache lookup to client credentials grant
-06/2019 | 0.4.0-preview | Exposed AcquireToken by refresh token
-05/2019 | 0.3.0-preview | FOCI support, Interfaces, Cache compatibility with MSAL .NET, Python  |
-05/2019 | 0.2.0-preview | Support for B2C accounts |
-02/2019 | 0.1.0-preview | ADAL parity, builder pattern, telemetry, cache, authority aliases
+Oct 29 2020| [1.8.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.8.0) | ITenantProfile added to IAuthenticationResult for easier access to ID token claims
+Sep 27 2020 | [1.7.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.7.1) | sendX5c API added to IConfidentialClientApplication to specify if the x5c claim
+Sep 6 2020 | [1.7.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.7.0) | Tenant profiles added to IAccount. Support of certificate chain has been added.|
+Aug 17 2020 | [1.6.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.6.2) | Fix for "NullPointerException during accessing B2C authority aliases". Adding extraScopesToConsent parameter to AuthorizationRequestUrlParameters builder.|
+_History_ |  | Memory Lane (TBD)
