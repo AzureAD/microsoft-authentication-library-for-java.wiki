@@ -22,10 +22,10 @@ The Microsoft Authentication Library for Java (MSAL4J) enables applications to i
 ## Roadmap
 Date | Release | Main features
 -----| ------- | ---------|
-March 25th, 2022 | [1.11.3](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.3) | Allow client assertions as callbacks and as per-request parametersSupport for throttling instructions, improved authority validation 
-03/2020 | 1.4.0 | Support for acquire token interactive via system browser, authorization url builder 
-02/2020 | 1.3.0 | Support for passing in instance discovery metadata
-01/2019 | 1.2.0 | Support for ADFS 2019 
+Mar 25 2022 | [1.11.3](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.3) | Allow client assertions as callbacks and as per-request parameters 
+Feb 9 2022 | [1.11.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.2) | Updated oauth2-oidc-sdk version to address security vulnerability
+Feb 3 2022 | [1.11.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.1) | Fixed Retrofit security vulnerabilities
+Jul 6 2021| [1.11.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.0) | Adds ability to override authority in AcquireToken callsSupport for ADFS 2019 
 12/2019| 1.1.0 | Support for custom HTTP client configuration
 12/2019 | 1.0.0 | [GA of MSAL Java](https://developer.microsoft.com/en-us/identity/blogs/microsoft-authentication-libraries-for-java-and-python-are-now-generally-available/)
 11/2019 | 1.0.0 | [Public Preview of MSAL Java](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/msal-java-1-release)
