@@ -36,4 +36,4 @@ Oct 29 2020| [1.8.0](https://github.com/AzureAD/microsoft-authentication-library
 Sep 27 2020 | [1.7.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.7.1) | sendX5c API added to IConfidentialClientApplication to specify if the x5c claim
 Sep 6 2020 | [1.7.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.7.0) | Tenant profiles added to IAccount. Support of certificate chain has been added.|
 Aug 17 2020 | [1.6.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.6.2) | Fix for "NullPointerException during accessing B2C authority aliases". Adding extraScopesToConsent parameter to AuthorizationRequestUrlParameters builder.|
-_History_ |  | Memory Lane (TBD)
+_History_ |  | Memory Lane (coming soon)
