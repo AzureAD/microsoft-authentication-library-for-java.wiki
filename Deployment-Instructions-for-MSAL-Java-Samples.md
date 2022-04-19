@@ -43,7 +43,7 @@ To deploy the sample to WebLogic via the web console:
 3. Go to Domain Structure > Deployments, click Install, click upload your files, and find the .war file you built with Maven
 
 4. Select Install this deployment as an application, click Next, click Finish, and then Save
-    * Most of the default settings should be fine except that you should name the application to match the 'Redirect URI' you set in sample configuration/Azure app registration, i.e. in the redirect URI is `http://localhost:7001/msal4j-servlet-auth` then you should name the application 'msal4j-servlet-auth'
+    * Most of the default settings should be fine except that you should name the application to match the 'Redirect URI' you set in sample configuration/Azure app registration, i.e. if the redirect URI is `http://localhost:7001/msal4j-servlet-auth` then you should name the application 'msal4j-servlet-auth'
 
 5. Go back to Domain Structure > Deployments, and Start your application
 
@@ -66,7 +66,7 @@ To deploy the sample to JBoss EAP via the web console:
 
 3. Go to Deployments, click Add, and upload the .war you built
 
-4. Most of the default settings should be fine except that you should name the application to match the 'Redirect URI' you set in sample configuration/Azure app registration, i.e. in the redirect URI is `http://localhost:9990/msal4j-servlet-auth/` then you should name the application 'msal4j-servlet-auth'
+4. Most of the default settings should be fine except that you should name the application to match the 'Redirect URI' you set in sample configuration/Azure app registration, i.e. if the redirect URI is `http://localhost:9990/msal4j-servlet-auth/` then you should name the application 'msal4j-servlet-auth'
 
 5. Select the .war file you uploaded, click En/Disable, and Confirm to start the application
 
@@ -85,7 +85,7 @@ Top deploy the sample using the Websphere's Integrated Solutions Console:
 
 2. Choose the .war you built, then click 'next' until you get to the 'Map context roots for Web modules' installation step (the other default settings should be fine)
 
-3. For the context root, set it to the same value as after the port number in the 'Redirect URI' you set in sample configuration/Azure app registration, i.e. in the redirect URI is `http://localhost:9080/msal4j-servlet-auth/` then the context root should just be 'msal4j-servlet-auth'
+3. For the context root, set it to the same value as after the port number in the 'Redirect URI' you set in sample configuration/Azure app registration, i.e. if the redirect URI is `http://localhost:9080/msal4j-servlet-auth/` then the context root should just be 'msal4j-servlet-auth'
 
 4. Click 'Finish', and after the application finishes installing go to the 'Websphere enterprise applications' section of the 'Applications' tab
 
