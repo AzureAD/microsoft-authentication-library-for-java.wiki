@@ -13,7 +13,7 @@
 - [Fiddler](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Fiddler)
 
 ### Advanced topics
-- [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging?tabs=java)
+- [Logging](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-logging-java)
 - [Exceptions](https://github.com/AzureAD/microsoft-authentication-library-for-java/wiki/Exceptions)
 - [Token Cache](https://docs.microsoft.com/en-us/azure/active-directory/develop/msal-java-token-cache-serialization)
 - [Claims Challenge](https://docs.microsoft.com/en-us/azure/active-directory/develop/conditional-access-dev-guide)
