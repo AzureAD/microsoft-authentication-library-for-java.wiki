@@ -23,6 +23,8 @@ The Microsoft Authentication Library for Java (MSAL4J) enables applications to i
 Date | Release | Main features
 -----| ------- | ---------|
 Releases | [All Releases](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases)|
+Jun 30 2022 | [1.13.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.0) | Provide token caching functionality for managed identity tokens
+May 06 2022 | [1.12.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.12.0) | Updates several dependencies to avoid security vulnerabilities 
 Mar 25 2022 | [1.11.3](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.3) | Allow client assertions as callbacks and as per-request parameters 
 Feb 9 2022 | [1.11.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.2) | Updated oauth2-oidc-sdk version to address security vulnerability
 Feb 3 2022 | [1.11.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.1) | Fixed Retrofit security vulnerabilities
