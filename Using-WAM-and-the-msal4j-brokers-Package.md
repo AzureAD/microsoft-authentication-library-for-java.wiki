@@ -47,3 +47,18 @@ Username/Password | Yes | This flow may become deprecated in MSAL Java in the ne
 Although the API in MSAL Java is simple, the underlying functionality is handle by several Java and native packages. Exceptions and errors can come from any part of this chain, however MSAL Java tries to add context and information to errors whenever possible.
 
 See here for a list of common errors and solutions: [TODO: page covering exceptions we can throw]
+
+### Extra details
+Note: This section is not necessary for using WAM or msal4j-brokers, and is just meant to get extra clarity and background on all the components involved.
+
+Although the API for enabling a broker is very simple, under the hood a number of packages are used to actually provide this feature:
+* [msal4j-brokers](https://mvnrepository.com/artifact/com.microsoft.azure/msal4j-brokers) - Essentially a thin layer between msal4j and javamsalruntime, meant to handle the conversion between requests from msal4j and results from javamsalruntime
+* [javamsalruntime](https://mvnrepository.com/artifact/com.microsoft.azure/javamsalruntime) - A Java project that uses [JNA](https://mvnrepository.com/artifact/com.microsoft.azure/javamsalruntime) to call into native code, converting Java classes and variables into C#/C++ equivalents and vice versa
+* MSALRruntime - A C++/C# project that provides APIs for accessing WAM and a number of other features, and eventually other auth brokers. This project produces the dll packages that javamsalruntime calls via JNA, and is the ultimate decider for what scenarios msal4j-brokers can support
+
+In short, the full package setup looks something like this:
+
+![PackageDiagram drawio](https://user-images.githubusercontent.com/62066438/216450320-10e7599d-0989-4a95-9930-6399c8ffcf66.svg)
+
+
+
