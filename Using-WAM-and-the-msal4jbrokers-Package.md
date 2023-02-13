@@ -40,7 +40,7 @@ Additionally, only certain scenarios are supported by WAM. Currently only public
 Auth flow | Supported | Notes
 -----| ------- | ---------|
 Silent | Yes | Supports both the existing MSAL Java behavior of retrieving cached tokens, as well new behavior of attempting a silent sign-in using the default OS account
-Interactive | Yes |
+Interactive | Yes | Rather than opening a browser tab, WAM currently pops up a UI window where your users can enter their credentials, and in order to properly show that window to your users you should [provide the window handle](https://github.com/AzureAD/microsoft-authentication-library-for-java/blob/7b64feac207fb67aeaa21e1bb19d2a3d37f1c359/msal4j-sdk/src/main/java/com/microsoft/aad/msal4j/InteractiveRequestParameters.java#L103) of your application as part of the request. If your application is console-based we should be able to discover the window handle for you, however if your application contains multiple custom UI elements then you should provide the window handle to avoid issues (such as the popup appearing behind other windows, blocking unrelated UI elements, etc.)
 Username/Password | Yes | This flow may become deprecated in MSAL Java in the near future, and is already marked as deprecated in msal4j-brokers
 
 ### Handling exceptions
