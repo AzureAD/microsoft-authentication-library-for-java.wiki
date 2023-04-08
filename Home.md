@@ -23,6 +23,7 @@ The Microsoft Authentication Library for Java (usually shortened to MSAL Java or
 Date | Release | Main features
 -----| ------- | ---------|
 Releases | [All Releases](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases)|
+Oct 31 2022 | [1.13.3](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.3) | Update jackson-databind version to 2.13.4.2
 Oct 10 2022 | [1.13.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.2) | Add IBroker interface
 Sep 20 2022 | [1.13.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.1) | Bug fixes and improvements for region API
 Jun 30 2022 | [1.13.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.0) | Provide token caching functionality for managed identity tokens
@@ -35,5 +36,4 @@ Jun 16 2021| [1.10.1](https://github.com/AzureAD/microsoft-authentication-librar
 Apr 26 2021 | [1.10.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.10.0) | Instance aware support for interactive requests. Default cache lookup for on-behalf-of and client credential flows.
 Feb 12 2021 |[1.9.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.9.1) | Update com.fasterxml.jackson.core.jackson-databind to 2.12.1
 Feb 2 2021 | [1.9.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/1.9.0) | Add support for Azure region discovery
-Dec 14 2020 | [1.8.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.8.1)| New ClaimsRequest class to allow ID token claims to be requested as part of any token request
 _History_ |  | [Memory Lane](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases?page=2)
