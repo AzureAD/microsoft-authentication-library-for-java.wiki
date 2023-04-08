@@ -23,6 +23,8 @@ The Microsoft Authentication Library for Java (usually shortened to MSAL Java or
 Date | Release | Main features
 -----| ------- | ---------|
 Releases | [All Releases](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases)|
+Mar 1 2023 | [1.13.5](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.5) | Added support for current and legacy B2c authority formats.
+Jan 30 2023 | [1.13.4](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.4) | Regional endpoint updates
 Oct 31 2022 | [1.13.3](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.3) | Update jackson-databind version to 2.13.4.2
 Oct 10 2022 | [1.13.2](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.2) | Add IBroker interface
 Sep 20 2022 | [1.13.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.13.1) | Bug fixes and improvements for region API
@@ -34,6 +36,4 @@ Feb 3 2022 | [1.11.1](https://github.com/AzureAD/microsoft-authentication-librar
 Jul 6 2021| [1.11.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.11.0) | Adds ability to override authority in AcquireToken callsSupport for ADFS 2019 
 Jun 16 2021| [1.10.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.10.1) | Improved behavior when using regional authorities. Scope override issue in OBO flow has been fixed.
 Apr 26 2021 | [1.10.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.10.0) | Instance aware support for interactive requests. Default cache lookup for on-behalf-of and client credential flows.
-Feb 12 2021 |[1.9.1](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/v1.9.1) | Update com.fasterxml.jackson.core.jackson-databind to 2.12.1
-Feb 2 2021 | [1.9.0](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases/tag/1.9.0) | Add support for Azure region discovery
 _History_ |  | [Memory Lane](https://github.com/AzureAD/microsoft-authentication-library-for-java/releases?page=2)
