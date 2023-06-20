@@ -1,4 +1,4 @@
-**Note:** This functionality is currently in a beta release ([1.14.x-beta](https://mvnrepository.com/artifact/com.microsoft.azure/msal4j/1.14.0-beta)) while it undergoes internal testing. Although the core functionality and APIs are most likely finalized, anything described here could potentially change during the beta. This page will be kept up to date with the latest beta version, as well as the final release.
+**Note:** This functionality is currently in a beta release of both the MSAL Java package ([1.14.x-beta](https://mvnrepository.com/artifact/com.microsoft.azure/msal4j)) and the MSAL Java Brokers package ([1.0.x-beta](https://mvnrepository.com/artifact/com.microsoft.azure/msal4j-brokers)) while they undergo internal testing. Although the core functionality and APIs are most likely finalized, anything described here could potentially change during the beta. This page will be kept up to date with the latest beta version, as well as the final release.
 
 ***
 
@@ -6,10 +6,7 @@
 
 ### Before you start
 
-First, you will need to... [TODO: need a link, there's on onboarding process to allow an Azure app to use WAM]
-
-Second, in addition to the main msal4j package your project will need a new dependency: [msal4j-brokers](https://mvnrepository.com/artifact/com.microsoft.azure/msal4j-brokers). This package contains everything that is needed for MSAL Java to access the native WAM API on your behalf.
-
+In addition to the main msal4j package you may be familiar with, your project will need a new dependency: [msal4j-brokers](https://mvnrepository.com/artifact/com.microsoft.azure/msal4j-brokers). This package contains everything that is needed for MSAL Java to access the native WAM API on your behalf.
 
 ### How to enable brokers in your application
 
@@ -30,23 +27,34 @@ PublicClientApplication pca = PublicClientApplication.builder(clientId).
 
 And that's it. Once a broker is set, whenever you call one of MSAL Java's existing acquireToken APIs it will attempt to use the broker you provided, in this case the one for WAM.
 
+Currently the only supported broker is WAM, and the support for it comes from a project called MSALRuntime, which is a project related to MSAL C++.
 
-### Limitations
+
+### Supported Flows and Limitations
 Not all platforms support WAM, so if your application is running on an OS where WAM is not supported then MSAL Java will log a warning saying so and fall back to traditional authentication flows.
 
-[TODO: list of supported platforms: Windows 10+ 32-bit, 64-bit, and ARM64. Any others?]
+Currently, MSAL Java provides supported for using WAM in: Windows 10+ 32-bit, 64-bit, and ARM64
 
 Additionally, only certain scenarios are supported by WAM. Currently only public client scenarios are supported, and only for these auth flows:
-Auth flow | Supported | Notes
+Auth flow | Notes
 -----| ------- | ---------|
-Silent | Yes | Supports both the existing MSAL Java behavior of retrieving cached tokens, as well new behavior of attempting a silent sign-in using the default OS account
-Interactive | Yes | Rather than opening a browser tab, WAM currently pops up a UI window where your users can enter their credentials, and in order to properly show that window to your users you should [provide the window handle](https://github.com/AzureAD/microsoft-authentication-library-for-java/blob/7b64feac207fb67aeaa21e1bb19d2a3d37f1c359/msal4j-sdk/src/main/java/com/microsoft/aad/msal4j/InteractiveRequestParameters.java#L103) of your application as part of the request. If your application is console-based we should be able to discover the window handle for you, however if your application contains multiple custom UI elements then you should provide the window handle to avoid issues (such as the popup appearing behind other windows, blocking unrelated UI elements, etc.)
-Username/Password | Yes | This flow may become deprecated in MSAL Java in the near future, and is already marked as deprecated in msal4j-brokers
+Silent | Supports both the existing MSAL Java behavior of retrieving cached tokens (if an account is provided to SilentParameters), as well new behavior of attempting a silent sign-in using the default OS account (if no account is provided)
+Interactive | Rather than opening a browser tab, WAM currently pops up a UI window where your users can enter their credentials, and in order to properly show that window to your users you should [provide the window handle](https://github.com/AzureAD/microsoft-authentication-library-for-java/blob/7b64feac207fb67aeaa21e1bb19d2a3d37f1c359/msal4j-sdk/src/main/java/com/microsoft/aad/msal4j/InteractiveRequestParameters.java#L103) of your application as part of the request. If your application is console-based we should be able to discover the window handle for you, however if your application contains multiple custom UI elements then you should provide the window handle to avoid issues (such as the popup appearing behind other windows, blocking unrelated UI elements, etc.)
+Username/Password | This flow may become deprecated in MSAL Java in the near future, and is already marked as deprecated in msal4j-brokers. However, the behavior is the same as basic MSAL Java: simply provide a username and password, and WAM will attempt to use those credentials to get a token
 
 ### Handling exceptions
-Although the API in MSAL Java is simple, the underlying functionality is handle by several Java and native packages. Exceptions and errors can come from any part of this chain, however MSAL Java tries to add context and information to errors whenever possible.
+Although the API in MSAL Java is simple, the underlying functionality is handled by several different Java and native packages, some of which we do not have direct control over. Exceptions and errors can come from any part of this chain, however MSAL Java tries to add context and information to errors whenever possible.
 
-See here for a list of common errors and solutions: [TODO: page covering exceptions we can throw]
+MSAL Java will provide useful error messages and error codes directly from MSALRuntime/WAM when relevant, however for deeper debugging you can enable logging directly from MSALRuntime via the `MsalRuntimeBroker` object:
+
+```Java
+MsalRuntimeBroker broker = new MsalRuntimeBroker();
+
+MsalRuntimeInterop.enableLogging(enableLogging); //Allows MSAL Java to log all logs produced by MSALRuntime
+MsalRuntimeInterop.enableLoggingPii(enablePII); //Allows PII data to appear in logs. If false, you will see '(pii)' or similar in logs where PII data would have appeared
+```
+
+This logging can be activated/deactivated at any point via the above APIs, and they will follow the same verbosity level as MSAL Java. Note: while they will follow the same logging level as MSAL Java (info/debug/error/etc.), at each level MSALRuntime tends to be much more verbose that MSAL Java, so this setting is likely only useful for debugging.
 
 ### Extra details
 Note: This section is not necessary for using WAM or msal4j-brokers, and is just meant to get extra clarity and background on all the components involved.
