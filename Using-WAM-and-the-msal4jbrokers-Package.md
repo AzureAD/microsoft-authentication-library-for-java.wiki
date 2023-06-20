@@ -53,6 +53,7 @@ IAuthenticationResult result = someClientApp.acquireToken(parameters);
 ```
 
 The `proofOfPossession` parameter takes three items:
+Parameter | Notes
 -----| ---------|
 HTTP Method | An HTTP method (GET, POST, etc.) that will be used to access the resource URI
 Resource URI | The URI of the resource the token should be bound to
