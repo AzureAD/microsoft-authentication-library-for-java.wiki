@@ -30,17 +30,33 @@ And that's it. Once a broker is set, whenever you call one of MSAL Java's existi
 Currently the only supported broker is WAM, and the support for it comes from a project called MSALRuntime, which is a project related to MSAL C++.
 
 
-### Supported Flows and Limitations
+### Supported Flows, Features, and Limitations
 Not all platforms support WAM, so if your application is running on an OS where WAM is not supported then MSAL Java will log a warning saying so and fall back to traditional authentication flows.
 
 Currently, MSAL Java provides supported for using WAM in: Windows 10+ 32-bit, 64-bit, and ARM64
 
 Additionally, only certain scenarios are supported by WAM. Currently only public client scenarios are supported, and only for these auth flows:
 Auth flow | Notes
------| ------- | ---------|
+-----| ---------|
 Silent | Supports both the existing MSAL Java behavior of retrieving cached tokens (if an account is provided to SilentParameters), as well new behavior of attempting a silent sign-in using the default OS account (if no account is provided)
 Interactive | Rather than opening a browser tab, WAM currently pops up a UI window where your users can enter their credentials, and in order to properly show that window to your users you should [provide the window handle](https://github.com/AzureAD/microsoft-authentication-library-for-java/blob/7b64feac207fb67aeaa21e1bb19d2a3d37f1c359/msal4j-sdk/src/main/java/com/microsoft/aad/msal4j/InteractiveRequestParameters.java#L103) of your application as part of the request. If your application is console-based we should be able to discover the window handle for you, however if your application contains multiple custom UI elements then you should provide the window handle to avoid issues (such as the popup appearing behind other windows, blocking unrelated UI elements, etc.)
 Username/Password | This flow may become deprecated in MSAL Java in the near future, and is already marked as deprecated in msal4j-brokers. However, the behavior is the same as basic MSAL Java: simply provide a username and password, and WAM will attempt to use those credentials to get a token
+
+New to MSAL Java is the concept of proof-of-possession(POP) tokens, which are tokens that are bound to a specific device and resource. In order to get POP tokens you must have enabled the broker in your client app, and from then on you need only use the new `proofOfPossession()` option in the parameters builder for one of the above flows. For example, here is how to get a POP token in the interactive flow:
+```Java
+InteractiveRequestParameters parameters = InteractiveRequestParameters.builder(someUrl)
+                .scopes(someScopes);
+                .proofOfPossession(httpMethod, resourceUri, nonce)
+                .build()
+
+IAuthenticationResult result = someClientApp.acquireToken(parameters);
+```
+
+The `proofOfPossession` parameter takes three items:
+-----| ---------|
+HTTP Method | An HTTP method (GET, POST, etc.) that will be used to access the resource URI
+Resource URI | The URI of the resource the token should be bound to
+Nonce | In most cases, this can be null. Certain scenarios will return a claims challenge containing a nonce as part of a token request rather than a token. If this happens, simply copy the nonce value from the claims challenge and retry the token request with the nonce in the parameter. (TODO: links to relevant docs for this advanced scenario) 
 
 ### Handling exceptions
 Although the API in MSAL Java is simple, the underlying functionality is handled by several different Java and native packages, some of which we do not have direct control over. Exceptions and errors can come from any part of this chain, however MSAL Java tries to add context and information to errors whenever possible.
