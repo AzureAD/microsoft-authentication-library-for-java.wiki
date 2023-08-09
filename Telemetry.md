@@ -32,3 +32,18 @@ Then register your telemetry consumer with the client application:
                 .build();
 
 ```
+
+Using that simple Consumer example above, when acquiring tokens you will see data about events printed alongside your likes, such as this one which describes a successful call to the token endpoint:
+```
+Event Name: msal.http_event   
+   start_time=1691604456963
+   msal.http_path=https://login.microsoftonline.com/<tenant>/oauth2/v2.0/token
+   msal.request_id_header=0ab7d6cc-e0a9-48e7-bab0-83c82ed60e01
+   msal.server_error_code=0
+   msal.token_age=
+   elapsed_time=789
+   msal.http_method=POST
+   event_name=msal.http_event
+   msal.server_sub_error_code=0
+   msal.response_code=200
+```
