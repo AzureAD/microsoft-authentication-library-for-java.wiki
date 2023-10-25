@@ -17,7 +17,7 @@ Once you have msal4j and msal4j-brokers as dependencies in your project, you wil
 
 To start using WAM in your application, you simply need to pass an instance of `MsalRuntimeBroker` into `PublicClientApplication's` broker parameter:
 ```java
-MsalRuntimeBroker broker = new MsalRuntimeBroker();
+Broker broker = new Broker.Builder().supportWindows(true).build(); //at least one OS support option must be 'true'
 
 PublicClientApplication pca = PublicClientApplication.builder(clientId).
     authority(authority).
@@ -27,8 +27,7 @@ PublicClientApplication pca = PublicClientApplication.builder(clientId).
 
 And that's it. Once a broker is set, whenever you call one of MSAL Java's existing acquireToken APIs it will attempt to use the broker you provided, in this case the one for WAM.
 
-Currently the only supported broker is WAM, and the support for it comes from a project called MSALRuntime, which is a project related to MSAL C++.
-
+**Note**: currently the only supported broker is WAM on Windows operating systems
 
 ### Supported Flows, Features, and Limitations
 Not all platforms support WAM, so if your application is running on an OS where WAM is not supported then MSAL Java will log a warning saying so and fall back to traditional authentication flows.
